@@ -6,7 +6,6 @@ node_modules
 .pnp.js
 
 # Local env files
-.env
 .env.development.local
 .env.test.local
 .env.production.local
@@ -35,3 +34,4 @@ yarn-error.log*
 # Misc
 .DS_Store
 *.pem
+config.bat
